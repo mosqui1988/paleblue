@@ -1,46 +1,61 @@
-# PaleBlue
+<div align="center">
 
-> **La Tierra real, en pixel art animado, como fondo de tu escritorio KDE Plasma 6.** El Sol, la Luna y los planetas están donde están de verdad en tu cielo; el día y la noche avanzan con la hora real; te avisa de eclipses, lluvias de estrellas, superlunas y pasos de la ISS, y cuando despega un cohete de SpaceX, la Tierra rueda sola hasta la plataforma para que lo veas salir.
+<img src="capturas/cabecera.gif" alt="PaleBlue: la Tierra en pixel art girando, de Europa de día a América de noche" width="100%">
 
-![PaleBlue: una vuelta al mundo en pixel art, con América de noche, Asia y vuelta a Europa](capturas/vuelta.gif)
+### La Tierra real, en pixel art animado, para tu escritorio KDE Plasma 6
 
-**Instalación rápida:** descarga `paleblue-1.0.0.tar.gz` desde [Releases](../../releases), descomprímelo y ejecuta `./instalar.sh` (o `./instalar.sh --grafico` para hacerlo con ventanas). **Sin `sudo`, sin root:** todo va a tu carpeta personal, antes guarda una copia de tus ajustes y se quita con un clic.
+El Sol, la Luna y los planetas están **donde están de verdad** en tu cielo. El día y la noche avanzan con la **hora real**.<br>
+Te avisa de **eclipses, lluvias de estrellas, superlunas y pasos de la ISS**… y cuando despega un cohete de **SpaceX**,<br>
+la Tierra rueda sola hasta la plataforma para que lo veas salir. 🚀
 
-SHA-256 del paquete 1.0.0: `dba4c0935347aa4fa2cd280f7a23ec7adf3b2131a4fa0d87f6dc13991859b46a`
+[![Versión 1.0.0](https://img.shields.io/badge/versión-1.0.0-6ed4f6?style=for-the-badge&labelColor=0c0f24)](../../releases/latest)
+[![KDE Plasma 6](https://img.shields.io/badge/KDE_Plasma-6-6ed4f6?style=for-the-badge&logo=kde&logoColor=white&labelColor=0c0f24)](https://kde.org/plasma-desktop/)
+[![Licencia GPL-3.0](https://img.shields.io/badge/licencia-GPL--3.0-ffc660?style=for-the-badge&labelColor=0c0f24)](LICENSE)<br>
+![Sin sudo](https://img.shields.io/badge/sin_sudo-✓-8496be?style=flat-square&labelColor=0c0f24)
+![6 idiomas](https://img.shields.io/badge/idiomas-es_·_en_·_it_·_de_·_fr_·_pt-8496be?style=flat-square&labelColor=0c0f24)
+![Funciona sin red](https://img.shields.io/badge/funciona_sin_red-✓-8496be?style=flat-square&labelColor=0c0f24)
 
-Licencia: GPL-3.0-or-later (código y arte). Las piezas de terceros mantienen la suya: ver [Licencias y créditos](#licencias-y-créditos).
+**[⬇ Descargar](../../releases/latest)** · [Capturas](#capturas) · [Instalar](#instalar) · [Configurar](#usar-y-configurar) · [Privacidad](#privacidad-y-red) · [English](#english)
 
-**Índice:** [Capturas](#capturas) · [Qué incluye](#qué-incluye) · [Requisitos](#requisitos) · [Instalar](#instalar) · [Usar y configurar](#usar-y-configurar) · [Deshacer](#deshacer) · [Privacidad y red](#privacidad-y-red) · [Cómo está hecho](#cómo-está-hecho) · [Pruebas](#pruebas) · [Licencias](#licencias-y-créditos) · [English](#english)
+</div>
 
 ---
 
 ## Capturas
 
-### Tu escritorio
-
 ![Escritorio KDE Plasma 6 con PaleBlue: la Tierra de fondo, ventanas con el tema, los botones y el recuadro del cielo](capturas/escritorio.png)
 
-### Día y noche reales
+<table>
+<tr>
+<td width="50%" align="center"><b>☀️ Día y noche reales</b><br><sub>luz, nubes, auroras y ciudades que se encienden</sub></td>
+<td width="50%" align="center"><b>🌐 Ve a cualquier ciudad</b><br><sub>escríbela y la Tierra rueda hasta allí</sub></td>
+</tr>
+<tr>
+<td><img src="capturas/dia.gif" alt="Un día acelerado: el atardecer avanza sobre Europa"></td>
+<td><img src="capturas/viaje.gif" alt="Viaje de Madrid a Tokio: la Tierra rueda hasta Japón de noche"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>🚀 Lanzamientos de SpaceX en directo</b><br><sub>la Tierra va a la plataforma, cuenta atrás y despega</sub></td>
+<td width="50%" align="center"><b>🔭 Lo que pasa en tu cielo</b><br><sub>planetas, ISS, eclipses, lluvias, superlunas</sub></td>
+</tr>
+<tr>
+<td><img src="capturas/lanzamiento.gif" alt="Lanzamiento de demostración desde Florida: cuenta atrás, despegue y estela"></td>
+<td><img src="capturas/recuadro-y-botones.png" alt="Botones del widget y recuadro «Próximo en el cielo» con planetas visibles, ISS, un lanzamiento y las Gemínidas"></td>
+</tr>
+</table>
 
-La luz, las nubes, las auroras y las ciudades encendidas siguen la **hora real**. El Sol, la Luna (con su fase) y los planetas aparecen donde los verías desde tu ciudad.
+<details>
+<summary><b>🌍 Una vuelta al mundo completa</b> (cada 30 min, siempre, o cuando pulses ▶ VUELTA)</summary>
 
-![Un día acelerado: el atardecer avanza sobre Europa](capturas/dia.gif)
+![Una vuelta al mundo: América de noche, Asia y vuelta a Europa](capturas/vuelta.gif)
 
-### Ir a cualquier sitio
+</details>
 
-Escribe una ciudad (o «lat, lon») en el botón **IR A** y la Tierra rueda hasta allí por el camino más corto; ves el cielo de ese lugar. **⌂ CASA** te devuelve.
+### Instalación rápida
 
-![Viaje de Madrid a Tokio: la Tierra rueda hasta Japón de noche](capturas/viaje.gif)
+Descarga `paleblue-1.0.0.tar.gz` desde [Releases](../../releases/latest), descomprímelo y ejecuta `./instalar.sh` (o `./instalar.sh --grafico` para hacerlo con ventanas). **Sin `sudo`, sin root:** todo va a tu carpeta personal, antes guarda una copia de tus ajustes y se quita con un clic.
 
-### Cada lanzamiento de SpaceX
-
-Un minuto antes de cada lanzamiento con hora confirmada, la Tierra va a la plataforma (Cabo Cañaveral, Vandenberg, Starbase…), cuenta atrás y despega un cohete. A los 4 minutos vuelve sola.
-
-![Lanzamiento de demostración desde Florida: cuenta atrás, despegue y estela](capturas/lanzamiento.gif)
-
-### Lo que pasa en tu cielo
-
-![Botones del widget y recuadro «Próximo en el cielo» con planetas visibles, ISS, un lanzamiento y las Gemínidas](capturas/recuadro-y-botones.png)
+SHA-256 del paquete 1.0.0: `dba4c0935347aa4fa2cd280f7a23ec7adf3b2131a4fa0d87f6dc13991859b46a`
 
 ---
 
