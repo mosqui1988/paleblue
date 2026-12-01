@@ -1,0 +1,15 @@
+# paquetes y material de redes (se publican en Releases / a mano, no en el repo)
+dist/
+# entorno y cachés
+.venv/
+__pycache__/
+*.pyc
+# datos de origen (se descargan: ver herramientas/construir-mapas.py) y mapas intermedios
+datos-fuente/
+mapas/
+# trabajo interno: maquetas, referencias con derechos de terceros, documentos de encargo
+maquetas/
+referencias/
+PROMPT.md
+DISEÑO.md
+*.mp4

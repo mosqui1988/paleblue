@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "PaleBlue"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Controls for the PaleBlue wallpaper: stay, spin now and then, keep spinning, spin now",
+        "Description[es]": "Controles del fondo PaleBlue: quieto, una vuelta de vez en cuando, girar siempre, vuelta ya",
+        "Description[it]": "Controlli dello sfondo PaleBlue: fermo, un giro ogni tanto, gira sempre, gira ora",
+        "Icon": "earth",
+        "Id": "org.paleblue.controles",
+        "License": "GPL-3.0-or-later",
+        "Name": "PaleBlue",
+        "Version": "1.0.0",
+        "Description[de]": "Steuerung für das PaleBlue-Hintergrundbild: stehen bleiben, ab und zu drehen, immer drehen, jetzt drehen, zu einem Ort rollen",
+        "Description[fr]": "Commandes du fond d’écran PaleBlue : fixe, un tour de temps en temps, tourner, un tour maintenant, aller à un lieu",
+        "Description[pt]": "Controlos do fundo PaleBlue: parado, uma volta de vez em quando, girar, volta agora, ir para um lugar"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

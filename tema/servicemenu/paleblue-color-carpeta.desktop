@@ -1,0 +1,72 @@
+[Desktop Entry]
+Type=Service
+MimeType=inode/directory;
+Actions=azul;cian;verde;ambar;naranja;rojo;violeta;gris;normal
+X-KDE-Submenu=Color de carpeta
+X-KDE-Submenu[en]=Folder color
+X-KDE-Submenu[it]=Colore cartella
+X-KDE-Priority=TopLevel
+Icon=folder-blue
+
+[Desktop Action azul]
+Name=Azul
+Name[en]=Blue
+Name[it]=Blu
+Icon=folder-blue
+Exec=sh "__RAIZ__/color-carpeta.sh" blue %F
+
+[Desktop Action cian]
+Name=Cian
+Name[en]=Cyan
+Name[it]=Ciano
+Icon=folder-cyan
+Exec=sh "__RAIZ__/color-carpeta.sh" cyan %F
+
+[Desktop Action verde]
+Name=Verde
+Name[en]=Green
+Name[it]=Verde
+Icon=folder-green
+Exec=sh "__RAIZ__/color-carpeta.sh" green %F
+
+[Desktop Action ambar]
+Name=Ámbar
+Name[en]=Amber
+Name[it]=Ambra
+Icon=folder-yellow
+Exec=sh "__RAIZ__/color-carpeta.sh" yellow %F
+
+[Desktop Action naranja]
+Name=Naranja
+Name[en]=Orange
+Name[it]=Arancione
+Icon=folder-orange
+Exec=sh "__RAIZ__/color-carpeta.sh" orange %F
+
+[Desktop Action rojo]
+Name=Rojo
+Name[en]=Red
+Name[it]=Rosso
+Icon=folder-red
+Exec=sh "__RAIZ__/color-carpeta.sh" red %F
+
+[Desktop Action violeta]
+Name=Violeta
+Name[en]=Violet
+Name[it]=Viola
+Icon=folder-violet
+Exec=sh "__RAIZ__/color-carpeta.sh" violet %F
+
+[Desktop Action gris]
+Name=Gris
+Name[en]=Grey
+Name[it]=Grigio
+Icon=folder-grey
+Exec=sh "__RAIZ__/color-carpeta.sh" grey %F
+
+[Desktop Action normal]
+Name=Quitar color
+Name[en]=Reset color
+Name[it]=Ripristina colore
+Icon=folder
+Exec=sh "__RAIZ__/color-carpeta.sh" normal %F

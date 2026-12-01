@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [ { "Name": "PaleBlue" } ],
+        "Description": "Animated pixel-art Earth with real day, night, Sun, Moon and planets",
+        "Description[es]": "La Tierra en pixel art animado, con día, noche, Sol, Luna y planetas reales",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "org.paleblue.wallpaper",
+        "License": "GPL-3.0-or-later",
+        "Name": "PaleBlue",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="20" viewBox="0 0 32 20">
+<g id="normal-center">
+<rect width="32" height="20" fill="#000" fill-opacity="0"/>
+<path fill="#94a6c9" fill-rule="evenodd" d="M1,0 H31 V1 H32 V15 H31 V16 H1 V15 H0 V1 H1 Z M1.5,1.5 V14.5 H30.5 V1.5 Z"/>
+<rect fill="#94a6c9" x="14.0" y="16" width="4" height="2"/>
+<rect fill="#94a6c9" x="9.0" y="18" width="14" height="2"/>
+</g>
+<g id="hover-center">
+<rect width="32" height="20" fill="#000" fill-opacity="0"/>
+<rect fill="#6ed4f6" fill-opacity="0.18" x="1.5" y="1.5" width="29.0" height="13.0"/>
+<path fill="#6ed4f6" fill-rule="evenodd" d="M1,0 H31 V1 H32 V15 H31 V16 H1 V15 H0 V1 H1 Z M1.5,1.5 V14.5 H30.5 V1.5 Z"/>
+<rect fill="#6ed4f6" x="14.0" y="16" width="4" height="2"/>
+<rect fill="#6ed4f6" x="9.0" y="18" width="14" height="2"/>
+</g>
+<g id="active-center">
+<rect width="32" height="20" fill="#000" fill-opacity="0"/>
+<rect fill="#6ed4f6" fill-opacity="0.4" x="1.5" y="1.5" width="29.0" height="13.0"/>
+<path fill="#6ed4f6" fill-rule="evenodd" d="M1,0 H31 V1 H32 V15 H31 V16 H1 V15 H0 V1 H1 Z M1.5,1.5 V14.5 H30.5 V1.5 Z"/>
+<rect fill="#6ed4f6" x="14.0" y="16" width="4" height="2"/>
+<rect fill="#6ed4f6" x="9.0" y="18" width="14" height="2"/>
+</g>
+</svg>

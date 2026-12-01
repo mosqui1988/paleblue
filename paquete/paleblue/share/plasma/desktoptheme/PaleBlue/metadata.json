@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Theme",
+  "KPlugin": {
+    "Id": "PaleBlue",
+    "Name": "PaleBlue",
+    "Name[es]": "PaleBlue",
+    "Description": "Pixel-art Plasma theme: deep-space blue, atmosphere-lit edges, planets as virtual desktops",
+    "Description[es]": "Tema de Plasma en pixel art: azul del espacio, bordes iluminados como la atmósfera, planetas como escritorios",
+    "Authors": [
+      {
+        "Name": "PaleBlue"
+      }
+    ],
+    "Category": "Plasma Theme",
+    "License": "GPL-2.0+",
+    "Version": "1.0"
+  },
+  "X-Plasma-API": "5.0"
+}

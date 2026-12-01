@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [{ "Name": "PaleBlue" }],
+        "Category": "",
+        "Description": "Pixel-art Earth seen from space: animated wallpaper with the real Sun, Moon and planets",
+        "Description[es]": "La Tierra vista desde el espacio en pixel art: fondo animado con el Sol, la Luna y los planetas reales",
+        "Description[it]": "La Terra vista dallo spazio in pixel art: sfondo animato con Sole, Luna e pianeti reali",
+        "Id": "org.paleblue.desktop",
+        "License": "GPL-2.0+",
+        "Name": "PaleBlue",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-APIVersion": "2"
+}
